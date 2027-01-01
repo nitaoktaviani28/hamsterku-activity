@@ -41,7 +41,7 @@ export default function Login({ onLogin }) {
           <div className="mx-auto w-fit mb-4">
             {isRegister ? <HamsterCelebrate size={96} /> : <HamsterHappy size={96} />}
           </div>
-          <h1 className="text-2xl font-bold" style={{ color: 'var(--text-primary)' }}>Hamsterku 2027</h1>
+          <h1 className="text-2xl font-bold" style={{ color: 'var(--text-primary)' }}>Hammy's Journey</h1>
           <p className="text-sm mt-1" style={{ color: 'var(--text-tertiary)' }}>
             {isRegister ? 'Buat akun baru yuk!' : 'Selamat datang kembali!'}
           </p>

@@ -34,7 +34,7 @@ export default function Layout({ page, setPage, dark, setDark, onExport, onImpor
         <div className="p-5 flex items-center gap-2.5">
           <HamsterIcon size={32} />
           <div>
-            <div className="font-semibold text-sm" style={{ color: 'var(--text-primary)' }}>Hamsterku</div>
+            <div className="font-semibold text-sm" style={{ color: 'var(--text-primary)' }}>Hammy's Journey</div>
             <div className="text-[10px]" style={{ color: 'var(--text-tertiary)' }}>Life & Career OS 2027</div>
           </div>
         </div>
@@ -100,7 +100,7 @@ export default function Layout({ page, setPage, dark, setDark, onExport, onImpor
             <Menu size={20} style={{ color: 'var(--text-primary)' }} />
           </button>
           <HamsterIcon size={24} />
-          <span className="font-semibold text-sm" style={{ color: 'var(--text-primary)' }}>Hamsterku</span>
+          <span className="font-semibold text-sm" style={{ color: 'var(--text-primary)' }}>Hammy's Journey</span>
         </div>
         <div className="p-4 md:p-6 lg:p-8 max-w-6xl mx-auto fade-in">
           {children}
